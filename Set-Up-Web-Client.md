@@ -33,7 +33,3 @@ npm test
 ```
 
 For detailed explanation on how things work, checkout the [guide](http://vuejs-templates.github.io/webpack/) and [docs for vue-loader](http://vuejs.github.io/vue-loader).
-
-
-# Source Structure
-Note that most of the styles and html are contained in the corresponding `.vue` file with the javascript logic itself. The vue.js has its own syntax, but once the attributes are named descriptive, additional documentation is redundant and only bloats files.
