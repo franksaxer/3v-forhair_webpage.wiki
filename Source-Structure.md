@@ -1,3 +1,6 @@
+# Source Structure
+Note that most of the styles and html are contained in the corresponding `.vue` file with the javascript logic itself. The vue.js has its own syntax, but once the attributes are named descriptive, additional documentation is redundant and only bloats files.
+
 ```
 src
 ├── App.vue                              # main app file with basic configuration
