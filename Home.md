@@ -1,1 +1,1 @@
-Welcome to the 3v-forhair_webpage wiki!
+The documentation is stored inside the repository itself. Take a look into the 'doc' folder. A table of contents, as well as much more information can be find on the main [README](https://github.com/franksaxer/3v-forhair_webpage/blob/master/README.md).
